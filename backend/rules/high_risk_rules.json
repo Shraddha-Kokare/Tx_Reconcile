@@ -1,0 +1,65 @@
+{
+  "category": "HIGH_RISK_RULES",
+  "rules": [
+    {
+      "id": "RULE_07_HIGH_VALUE_MISMATCH",
+      "name": "High Value Transaction Mismatch",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        {
+          "field": "amount",
+          "operator": "greater_than",
+          "value": 100000
+        },
+        {
+          "field": "amount",
+          "operator": "not_equals",
+          "tolerance": 0.01
+        }
+      ],
+      "action": "ESCALATE",
+      "actionParams": {
+        "confidenceScore": 0.95,
+        "severity": "CRITICAL",
+        "reason": "High-value mismatch"
+      }
+    },
+    {
+      "id": "RULE_08_STATUS_MISMATCH",
+      "name": "Status Mismatch",
+      "priority": 2,
+      "enabled": true,
+      "conditions": [
+        {
+          "field": "status",
+          "operator": "not_equals"
+        }
+      ],
+      "action": "REVIEW",
+      "actionParams": {
+        "confidenceScore": 0.7,
+        "severity": "MEDIUM",
+        "reason": "Different transaction status"
+      }
+    },
+    {
+      "id": "RULE_09_MISSING_TRANSACTION",
+      "name": "Missing Transaction",
+      "priority": 3,
+      "enabled": true,
+      "conditions": [
+        {
+          "field": "referenceId",
+          "operator": "is_null"
+        }
+      ],
+      "action": "ALERT",
+      "actionParams": {
+        "confidenceScore": 0.6,
+        "severity": "HIGH",
+        "reason": "Transaction missing in counter system"
+      }
+    }
+  ]
+}

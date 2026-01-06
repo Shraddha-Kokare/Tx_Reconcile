@@ -1,0 +1,112 @@
+{
+  "source": "core_banking",
+  "fileDate": "2026-01-03",
+  "transactions": [
+
+    {
+      "txn_id": "CB_TXN_001",
+      "account_no": "ACC_1001",
+      "customer_id": "CUST_001",
+      "amount": 1000.50,
+      "currency": "INR",
+      "txn_time": "2026-01-03T10:00:00Z",
+      "status": "POSTED",
+      "description": "UPI payment",
+      "reference_id": "PG_TXN_001"
+    },
+
+    {
+      "txn_id": "CB_TXN_002",
+      "account_no": "ACC_1002",
+      "customer_id": "CUST_002",
+      "amount": 2500.00,
+      "currency": "INR",
+      "txn_time": "2026-01-03T11:00:00Z",
+      "status": "POSTED",
+      "description": "Card payment",
+      "reference_id": "PG_TXN_002"
+    },
+
+    {
+      "txn_id": "CB_TXN_003",
+      "account_no": "ACC_1003",
+      "customer_id": "CUST_003",
+      "amount": 999.99,
+      "currency": "INR",
+      "txn_time": "2026-01-03T12:00:00Z",
+      "status": "POSTED",
+      "description": "Merchant payment",
+      "reference_id": "PG_TXN_003"
+    },
+
+    {
+      "txn_id": "CB_TXN_004",
+      "account_no": "ACC_1004",
+      "customer_id": "CUST_004",
+      "amount": 5000.00,
+      "currency": "INR",
+      "txn_time": "2026-01-03T13:00:00Z",
+      "status": "REVERSED",
+      "description": "UPI reversal",
+      "reference_id": "PG_TXN_004"
+    },
+
+    {
+      "txn_id": "CB_TXN_005",
+      "account_no": "ACC_1005",
+      "customer_id": "CUST_005",
+      "amount": 250000.00,
+      "currency": "INR",
+      "txn_time": "2026-01-03T14:00:00Z",
+      "status": "POSTED",
+      "description": "High value transfer",
+      "reference_id": "PG_TXN_005"
+    },
+    {
+      "txn_id": "CB_TXN_006",
+      "account_no": "ACC_1006",
+      "customer_id": "CUST_006",
+      "amount": 8000.00,
+      "currency": "INR",
+      "txn_time": "2026-01-03T15:00:00Z",
+      "status": "POSTED",
+      "description": "Wallet part payment",
+      "reference_id": "PG_TXN_006A"
+    },
+    {
+      "txn_id": "CB_TXN_007",
+      "account_no": "ACC_1006",
+      "customer_id": "CUST_006",
+      "amount": 2000.00,
+      "currency": "INR",
+      "txn_time": "2026-01-03T15:01:00Z",
+      "status": "POSTED",
+      "description": "Card part payment",
+      "reference_id": "PG_TXN_006B"
+    },
+
+    {
+      "txn_id": "CB_TXN_008",
+      "account_no": "ACC_1007",
+      "customer_id": "CUST_007",
+      "amount": 8300.00,
+      "currency": "INR",
+      "txn_time": "2026-01-03T16:00:00Z",
+      "status": "POSTED",
+      "description": "International card payment",
+      "reference_id": "PG_TXN_007"
+    },
+
+    {
+      "txn_id": "CB_TXN_009",
+      "account_no": "ACC_1008",
+      "customer_id": "CUST_008",
+      "amount": 1500.00,
+      "currency": "INR",
+      "txn_time": "2026-01-03T17:00:00Z",
+      "status": "POSTED",
+      "description": "UPI payment",
+      "reference_id": null
+    }
+  ]
+}

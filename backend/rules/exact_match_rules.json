@@ -1,0 +1,66 @@
+{
+  "category": "EXACT_MATCH_RULES",
+  "rules": [
+    {
+      "id": "RULE_01_REFERENCE_ID_MATCH",
+      "name": "Reference ID Match",
+      "priority": 1,
+      "enabled": true,
+      "conditions": [
+        {
+          "field": "referenceId",
+          "operator": "equals"
+        }
+      ],
+      "action": "AUTO_MATCH",
+      "actionParams": {
+        "confidenceScore": 1.0,
+        "reason": "Exact reference ID match"
+      }
+    },
+    {
+      "id": "RULE_02_EXACT_AMOUNT_SAME_CUSTOMER",
+      "name": "Exact Amount Same Customer",
+      "priority": 2,
+      "enabled": true,
+      "conditions": [
+        {
+          "field": "customerId",
+          "operator": "equals"
+        },
+        {
+          "field": "amount",
+          "operator": "equals",
+          "tolerance": 0.01
+        }
+      ],
+      "action": "AUTO_MATCH",
+      "actionParams": {
+        "confidenceScore": 0.95,
+        "reason": "Exact amount and customer match"
+      }
+    },
+    {
+      "id": "RULE_03_ACCOUNT_NUMBER_MATCH",
+      "name": "Same Account Same Amount",
+      "priority": 3,
+      "enabled": true,
+      "conditions": [
+        {
+          "field": "accountNumber",
+          "operator": "equals"
+        },
+        {
+          "field": "amount",
+          "operator": "equals",
+          "tolerance": 0.01
+        }
+      ],
+      "action": "AUTO_MATCH",
+      "actionParams": {
+        "confidenceScore": 0.95,
+        "reason": "Same account and amount"
+      }
+    }
+  ]
+}

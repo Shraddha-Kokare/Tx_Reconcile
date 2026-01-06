@@ -1,0 +1,81 @@
+{
+  "source": "payment_gateway",
+  "fileDate": "2026-01-03",
+  "transactions": [
+    {
+      "pg_txn_id": "PG_TXN_001",
+      "customer_id": "CUST_001",
+      "amount": 1000.50,
+      "currency": "INR",
+      "txn_time": "2026-01-03T10:02:00Z",
+      "status": "SUCCESS",
+      "description": "UPI payment",
+      "core_reference": "CB_TXN_001"
+    },
+    {
+      "pg_txn_id": "PG_TXN_002",
+      "customer_id": "CUST_002",
+      "amount": 2500.00,
+      "currency": "INR",
+      "txn_time": "2026-01-03T11:45:00Z",
+      "status": "SUCCESS",
+      "description": "Card payment",
+      "core_reference": "CB_TXN_002"
+    },
+    {
+      "pg_txn_id": "PG_TXN_003",
+      "customer_id": "CUST_003",
+      "amount": 1000.00,
+      "currency": "INR",
+      "txn_time": "2026-01-03T12:01:00Z",
+      "status": "SUCCESS",
+      "description": "Merchant payment + fee",
+      "core_reference": "CB_TXN_003"
+    },
+
+    
+    {
+      "pg_txn_id": "PG_TXN_004",
+      "customer_id": "CUST_004",
+      "amount": 5000.00,
+      "currency": "INR",
+      "txn_time": "2026-01-03T13:05:00Z",
+      "status": "SUCCESS",
+      "description": "UPI retry success",
+      "core_reference": "CB_TXN_004"
+    },
+    {
+      "pg_txn_id": "PG_TXN_005",
+      "customer_id": "CUST_005",
+      "amount": 249950.00,
+      "currency": "INR",
+      "txn_time": "2026-01-03T14:02:00Z",
+      "status": "SUCCESS",
+      "description": "High value transfer",
+      "core_reference": "CB_TXN_005"
+    },
+
+    {
+      "pg_txn_id": "PG_TXN_006A",
+      "customer_id": "CUST_006",
+      "amount": 10000.00,
+      "currency": "INR",
+      "txn_time": "2026-01-03T15:00:30Z",
+      "status": "SUCCESS",
+      "description": "Combined wallet + card payment",
+      "core_reference": null
+    },
+
+    {
+      "pg_txn_id": "PG_TXN_007",
+      "customer_id": "CUST_007",
+      "amount": 100.00,
+      "currency": "USD",
+      "txn_time": "2026-01-03T16:01:00Z",
+      "status": "SUCCESS",
+      "description": "International payment",
+      "core_reference": "CB_TXN_008"
+    }
+
+  ]
+}

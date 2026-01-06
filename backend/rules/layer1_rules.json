@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "description": "Layer 1 Rule-Based Reconciliation Rules",
+  "ruleFiles": [
+    "rules/exact_match_rules.json",
+    "rules/time_window_rules.json",
+    "rules/high_risk_rules.json"
+  ]
+}

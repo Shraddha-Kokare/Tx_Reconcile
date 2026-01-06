@@ -1,0 +1,73 @@
+{
+  "category": "TIME_WINDOW_RULES",
+  "rules": [
+    {
+      "id": "RULE_04_TIME_WINDOW_5_MIN",
+      "name": "Time Window Match 5 Minutes",
+      "priority": 4,
+      "enabled": true,
+      "conditions": [
+        {
+          "field": "timestamp",
+          "operator": "within",
+          "value": 300
+        },
+        {
+          "field": "amount",
+          "operator": "equals",
+          "tolerance": 0.01
+        }
+      ],
+      "action": "AUTO_MATCH",
+      "actionParams": {
+        "confidenceScore": 0.9,
+        "reason": "Matched within 5-minute posting delay"
+      }
+    },
+    {
+      "id": "RULE_05_TIME_WINDOW_1_HOUR",
+      "name": "Extended Time Window 1 Hour",
+      "priority": 5,
+      "enabled": true,
+      "conditions": [
+        {
+          "field": "timestamp",
+          "operator": "within",
+          "value": 3600
+        },
+        {
+          "field": "amount",
+          "operator": "equals",
+          "tolerance": 0.01
+        }
+      ],
+      "action": "AUTO_MATCH",
+      "actionParams": {
+        "confidenceScore": 0.85,
+        "reason": "Batch posting delay"
+      }
+    },
+    {
+      "id": "RULE_06_MIDNIGHT_CUTOFF",
+      "name": "Midnight Cut-Off Rule",
+      "priority": 6,
+      "enabled": true,
+      "conditions": [
+        {
+          "field": "transactionDate",
+          "operator": "date_boundary"
+        },
+        {
+          "field": "amount",
+          "operator": "equals",
+          "tolerance": 0.01
+        }
+      ],
+      "action": "AUTO_MATCH",
+      "actionParams": {
+        "confidenceScore": 0.85,
+        "reason": "Midnight processing cut-off"
+      }
+    }
+  ]
+}
